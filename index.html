@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Arakathir | Credentials Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header><img src="logo.webp" alt="Arakathir">
+        <div><strong>ARAKATHIR</strong><small> CREDENTIALS STUDIO</small></div><button id="logout" hidden>Sign
+            out</button>
+    </header>
+    <main>
+        <section id="login" class="login">
+            <aside><span class="tag">THE CREDENTIAL EXPERIENCE</span>
+                <h1>Achievement deserves recognition.</h1>
+                <p>A dedicated space to issue, manage and access professional certificates.</p>
+                <div class="seal">✦</div>
+                <p>Designed for learning. Built for recognition.</p>
+            </aside>
+            <div class="card"><span class="tag">WELCOME</span>
+                <h2>Sign in to your portal</h2>
+                <p>Choose your account type to continue.</p>
+                <form id="loginForm" autocomplete="off"><label>Account type<select id="type">
+                            <option value="student">Student</option>
+                            <option value="admin">Administrator</option>
+                        </select></label><label>Email / username<input id="user" name="portal_identity"
+                            autocomplete="off" required></label><label>Password<input id="pass" name="portal_secret"
+                            type="password" autocomplete="new-password" required></label><button class="primary">Sign in
+                        →</button>
+                    <p id="error" role="alert"></p>
+                </form><small>Local demonstration · Credentials portal</small>
+            </div>
+        </section>
+        <section id="admin" hidden>
+            <div class="hero"><span class="tag">ADMIN WORKSPACE</span>
+                <h1>Certificate studio</h1>
+                <p>Create meaningful credentials and manage student access.</p>
+            </div>
+            <div id="stats" class="stats"></div>
+            <div class="card">
+                <h2>Issue a credential</h2>
+                <form id="issue" autocomplete="off">
+                    <h3>01 / Student information</h3>
+                    <div class="grid"><label>Full name<input name="name" required></label><label>College /
+                            institution<input name="college" required></label><label>Department<input
+                                name="department"></label><label>Student / registration ID<input
+                                name="registration"></label><label>Student email<input name="email" type="email"
+                                autocomplete="off" required></label><label>Student password<input name="password"
+                                type="password" autocomplete="new-password" minlength="6"></label></div><small>Set a
+                        password for a new student. Leave blank to retain an existing password.</small>
+                    <h3>02 / Credential details</h3>
+                    <div class="grid"><label>Certificate type<select name="title">
+                                <option>Certificate of Internship</option>
+                                <option>Certificate of Completion</option>
+                                <option>Certificate of Achievement</option>
+                                <option>Certificate of Participation</option>
+                                <option>Certificate of Training</option>
+                            </select></label><label>Role / programme<input name="role" required></label><label>Start
+                            date<input name="start" type="date" required></label><label>End date<input name="end"
+                                type="date" required></label><label>Issue date<input name="issued" type="date"
+                                required></label><label>Grade / distinction (optional)<input
+                                name="grade"></label><label>Authorized signatory<input name="signatory"
+                                required></label><label>Designation<input name="designation" required></label></div>
+                    <label>Additional recognition (optional)<textarea name="note"
+                            maxlength="240"></textarea></label><button class="primary">Save & preview</button><button
+                        type="button" id="cancel" hidden>Cancel edit</button>
+                    <p id="notice" role="status"></p>
+                </form>
+            </div>
+            <div class="card records">
+                <h2>Issued certificates</h2><label>Search records<input id="search"></label>
+                <div id="records"></div>
+            </div>
+        </section>
+        <section id="student" hidden>
+            <div class="hero"><span class="tag">STUDENT WORKSPACE</span>
+                <h1>Your achievements</h1>
+                <p>Access and download your personal credentials.</p>
+            </div>
+            <div id="mine"></div>
+        </section>
+        <section id="preview" hidden>
+            <div class="actions"><button id="back">← Back</button><button class="primary" id="print">Download PDF /
+                    Print</button></div>
+            <div class="paper-wrap">
+                <article id="certificate"></article>
+            </div>
+        </section>
+    </main>
+    <footer>ARAKATHIR <span>·</span> Credentials Studio</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
