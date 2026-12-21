@@ -1,0 +1,457 @@
+* {
+    box-sizing: border-box
+}
+
+:root {
+    --navy: #102b42;
+    --gold: #b38a42;
+    --muted: #627386
+}
+
+body {
+    margin: 0;
+    background: #edf2f5;
+    color: var(--navy);
+    font: 16px system-ui, sans-serif
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 6%;
+    background: #fff;
+    border-bottom: 1px solid #dce4e9
+}
+
+header img {
+    width: 65px;
+    height: 55px;
+    object-fit: contain
+}
+
+header strong {
+    letter-spacing: 3px
+}
+
+header small {
+    letter-spacing: 2px;
+    font-size: 10px
+}
+
+header button {
+    margin-left: auto
+}
+
+main {
+    max-width: 1180px;
+    margin: 40px auto;
+    padding: 0 22px;
+    min-height: 76vh
+}
+
+small {
+    display: block;
+    color: var(--muted)
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 56px);
+    line-height: 1.1;
+    margin: 18px 0
+}
+
+h2 {
+    font-size: 28px;
+    margin: 12px 0
+}
+
+h3 {
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: #8b692f;
+    border-bottom: 1px solid #e5e9ec;
+    padding-bottom: 12px;
+    margin-top: 28px
+}
+
+p {
+    line-height: 1.6
+}
+
+.tag {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: var(--gold)
+}
+
+.login {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1000px;
+    margin: 60px auto;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 24px 70px #102b4220
+}
+
+.login aside,
+.hero {
+    background: radial-gradient(ellipse at top right, #355d70, transparent 65%), #102b42;
+    color: white;
+    padding: 50px
+}
+
+.login aside p,
+.hero p {
+    color: #d5e0e7
+}
+
+.seal {
+    font-size: 65px;
+    color: #e4c17c;
+    border: 1px solid #b38a42;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    display: grid;
+    place-items: center;
+    margin: 35px 0
+}
+
+.card {
+    background: white;
+    padding: 32px;
+    border: 1px solid #dce4e9;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px #102b4208
+}
+
+.login .card {
+    border-radius: 0;
+    padding: 45px
+}
+
+.hero {
+    border-radius: 18px;
+    margin-bottom: 24px;
+    padding: 30px
+}
+
+.grid,
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 12px 24px
+}
+
+.stats {
+    margin-bottom: 24px
+}
+
+.stats div {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    border-left: 4px solid var(--gold)
+}
+
+.stats b {
+    font-size: 30px;
+    display: block
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 650;
+    margin: 12px 0
+}
+
+input,
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd7df;
+    border-radius: 8px;
+    margin-top: 7px;
+    font: inherit;
+    background: #f9fbfc;
+    color: var(--navy)
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid #b38a42
+}
+
+button {
+    border: 1px solid #cbd6df;
+    background: white;
+    color: var(--navy);
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    margin: 5px 5px 5px 0
+}
+
+.primary {
+    background: var(--navy);
+    color: white;
+    border-color: var(--navy)
+}
+
+.login .primary {
+    width: 100%;
+    margin-top: 14px
+}
+
+.danger {
+    color: #a22
+}
+
+.records {
+    margin-top: 24px
+}
+
+.record {
+    background: white;
+    border: 1px solid #dce4e9;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 12px 0;
+    overflow-wrap: anywhere
+}
+
+.record p {
+    margin: 5px 0;
+    color: var(--muted)
+}
+
+#error,
+#notice {
+    color: #a22
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 24px;
+    font-size: 13px
+}
+
+footer span {
+    color: var(--gold)
+}
+
+[hidden] {
+    display: none !important
+}
+
+.actions {
+    margin-bottom: 15px
+}
+
+.paper-wrap {
+    overflow: auto;
+    padding: 8px
+}
+
+#certificate {
+    position: relative;
+    min-width: 740px;
+    width: 100%;
+    aspect-ratio: 297/210;
+    background: #fffdf7;
+    border: 12px solid #102b42;
+    outline: 2px solid #b38a42;
+    outline-offset: -22px;
+    text-align: center;
+    padding: 35px 55px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    color: #102b42;
+    overflow-wrap: anywhere
+}
+
+#certificate:before,
+#certificate:after {
+    content: '✦';
+    position: absolute;
+    color: #b38a42;
+    font-size: 30px;
+    top: 22px
+}
+
+#certificate:before {
+    left: 26px
+}
+
+#certificate:after {
+    right: 26px
+}
+
+.cert-logo {
+    width: 110px;
+    height: 65px;
+    object-fit: contain
+}
+
+.issuer {
+    font: 700 12px system-ui;
+    letter-spacing: 4px;
+    margin: 8px
+}
+
+.cert-type {
+    font-size: clamp(24px, 3.6vw, 42px);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 12px 0;
+    color: #102b42
+}
+
+.cert-name {
+    font-size: clamp(28px, 4vw, 48px);
+    color: #96702e;
+    border-bottom: 1px solid #b38a42;
+    padding: 0 28px 7px;
+    margin: 8px 0
+}
+
+.cert-copy {
+    font-size: 16px;
+    line-height: 1.45;
+    margin: 5px 0
+}
+
+.cert-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    width: 100%;
+    margin-top: 24px;
+    text-align: left;
+    font: 12px system-ui;
+    gap: 20px
+}
+
+.cert-bottom div:last-child {
+    text-align: right
+}
+
+.medal {
+    border: 3px double #b38a42;
+    border-radius: 50%;
+    padding: 13px;
+    color: #96702e;
+    font-size: 24px
+}
+
+.sig {
+    border-top: 1px solid #b38a42;
+    padding-top: 7px
+}
+
+@media(max-width:700px) {
+    .login {
+        grid-template-columns: 1fr;
+        margin: 15px auto
+    }
+
+    .login aside,
+    .login .card,
+    .card {
+        padding: 24px
+    }
+
+    main {
+        margin: 20px auto
+    }
+
+    .seal {
+        display: none
+    }
+}
+
+@page {
+    size: A4 landscape;
+    margin: 0
+}
+
+@media print {
+
+    header,
+    footer,
+    .actions,
+    #login,
+    #admin,
+    #student {
+        display: none !important
+    }
+
+    main,
+    .paper-wrap {
+        margin: 0;
+        padding: 0;
+        max-width: none;
+        overflow: visible
+    }
+
+    #certificate {
+        width: 297mm;
+        height: 210mm;
+        min-width: 0;
+        aspect-ratio: auto;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+        break-inside: avoid
+    }
+
+    .cert-type {
+        font-size: 30pt
+    }
+
+    .cert-name {
+        font-size: 34pt
+    }
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #627386;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 22px 0
+}
+
+.divider:before,
+.divider:after {
+    content: "";
+    height: 1px;
+    background: #dce4e9;
+    flex: 1
+}
+
+.login aside {
+    background: radial-gradient(ellipse at top right, #456f83, transparent 70%), linear-gradient(145deg, #102b42, #183e54)
+}
+
+.login .primary:hover {
+    background: #244b62
+}
+
+body {
+    background: radial-gradient(ellipse at top, #fff, #edf2f5 75%)
+}
